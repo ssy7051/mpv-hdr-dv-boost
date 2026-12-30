@@ -34,14 +34,14 @@ Designed and tuned for high-peak OLED displays (~1500–1600 nit) to deliver pun
    ├── mpv.conf
    ├── input.conf
    ├── scripts/
-   │   └── hdr-boost.lua
+   │   └── hdr-gain.lua
    └── shaders/
        └── hdr-boost.glsl
    ```
-2. Merge the HDR/Dolby Vision sections from `mpv.conf.example` into your `mpv.conf`.  
-   将 `mpv.conf.example` 中的配置合并到你的 `mpv.conf`。
-3. Merge the keybindings from `input.conf.example` into your `input.conf`.  
-   将 `input.conf.example` 中的快捷键合并到你的 `input.conf`。
+2. Merge the HDR/Dolby Vision sections from `mpv_example.conf` into your `mpv.conf`.  
+   将 `mpv_example.conf` 中的配置合并到你的 `mpv.conf`。
+3. Merge the keybindings from `input_example.conf` into your `input.conf`.  
+   将 `input_example.conf` 中的快捷键合并到你的 `input.conf`。
 
 ---
 
