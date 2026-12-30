@@ -65,6 +65,19 @@ Designed and tuned for high-peak OLED displays (~1500–1600 nit) to deliver pun
 
 ---
 
+## Troubleshooting / 常见问题
+
+* **Black screen, crash on startup, or HDR not triggering / 播放黑屏、闪退或无法触发 HDR**：  
+  The default config uses `gpu-api=vulkan`, which may not work properly on older GPUs, integrated graphics, or certain drivers. Open `mpv.conf` (or `portable_config/mpv.conf` in the Windows portable bundle) and change `gpu-api=vulkan` to:  
+  默认配置使用 `gpu-api=vulkan`，部分老显卡、核显或旧驱动可能不兼容。请打开 `mpv.conf`（整合包路径为 `portable_config/mpv.conf`），将 `gpu-api=vulkan` 改为：
+  ```ini
+  gpu-api=d3d11   # Windows recommended fallback / Windows 推荐备选
+  # or / 或者
+  gpu-api=auto    # Auto-detect / 自动选择
+  ```
+
+---
+
 ## License
 
 MIT License
